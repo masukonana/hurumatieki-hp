@@ -1,0 +1,71 @@
+body { font-family: sans-serif; margin: 0; background: #f2f2f2; }
+header { background: #008000; color: white; padding: 20px; text-align: center; }
+
+/* 次の電車の表示（自動） */
+.next-train-container {
+    background: #e6ffe6;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px;
+    border-bottom: 2px solid #008000;
+}
+
+.next-card {
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #008000;
+    text-align: center;
+    flex: 1;
+    max-width: 200px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.next-card .direction { font-size: 0.75rem; color: #666; }
+.time-display { font-size: 1.8rem; font-weight: bold; color: #d32f2f; }
+
+/* 折りたたみ（アコーディオン） */
+.accordion { margin-bottom: 10px; }
+.accordion-btn {
+    width: 100%; background: #333; color: white; padding: 15px;
+    border: none; border-radius: 5px; text-align: left;
+    font-size: 1rem; font-weight: bold; cursor: pointer;
+    display: flex; justify-content: space-between;
+}
+.accordion-content {
+    background: white;
+    max-height: 0; /* 最初は閉じる */
+    overflow: hidden;
+    transition: max-height 0.4s ease-out; /* スルスル動く */
+    border: 0 solid #ccc;
+}
+.accordion-content.open {
+    max-height: 1000px; /* 開いた時の高さ */
+    border: 1px solid #ccc;
+}
+
+/* テーブル */
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 10px; text-align: center; }
+th { background: #e6ffe6; }
+
+nav { background: #333; padding: 10px; text-align: center; }
+nav a { color: white; margin: 10px; text-decoration: none; font-weight: bold; }
+section { background: white; margin: 20px; padding: 20px; border-radius: 10px; }
+h2 { border-left: 6px solid green; padding-left: 10px; }
+footer { background: #333; color: white; text-align: center; padding: 15px; }
+
+
+/* 古町ガイド 写真3枚横並び */
+.photo-row {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.photo-row img {
+    width: 33.33%;
+    border-radius: 8px;
+    object-fit: cover;
+}

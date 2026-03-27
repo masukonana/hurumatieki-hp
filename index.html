@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>古町駅</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>古町駅</h1>
+</header>
+
+<!-- 次の電車の案内板（自動表示） -->
+<div class="next-train-container">
+    <div class="next-card">
+        <div class="direction">上り 新潟方面</div>
+        <div id="nextUpTime" class="time-display">--:--</div>
+    </div>
+    <div class="next-card">
+        <div class="direction">下り 白山方面</div>
+        <div id="nextDownTime" class="time-display">--:--</div>
+    </div>
+</div>
+
+<nav>
+    <a href="#about">駅について</a>
+    <a href="#timetable-section">時刻表</a>
+    <a href="#machiguide">古町まちガイド</a>
+</nav>
+
+<section id="about">
+    <h2>駅について</h2>
+    <p>古町駅は、新潟駅と白山駅の間に設置予定の駅です。</p>
+</section>
+
+<!-- 折りたたみ式の時刻表 -->
+<section id="timetable-section">
+    <h2>時刻表</h2>
+    
+    <div class="accordion">
+        <button class="accordion-btn" onclick="toggleAccordion('upWrapper')">
+            上り（新潟方面）の一覧を表示 <span>▼</span>
+        </button>
+        <div id="upWrapper" class="accordion-content">
+            <table id="upTable"></table>
+        </div>
+    </div>
+
+    <div class="accordion">
+        <button class="accordion-btn" onclick="toggleAccordion('downWrapper')">
+            下り（白山方面）の一覧を表示 <span>▼</span>
+        </button>
+        <div id="downWrapper" class="accordion-content">
+            <table id="downTable"></table>
+        </div>
+    </div>
+</section>
+
+<section id="machiguide">
+    <img src="img/machiguide-logo.png"
+         alt="新潟・古町まちガイド ロゴ"
+         style="max-width:220px; display:block; margin:0 auto 15px;">
+
+    <h2>古町まちガイド</h2>
+
+    <p>
+        古町は、信濃川と日本海に囲まれた「新潟島」の中心部に位置する、
+        新潟市を代表する歴史あるエリアです。
+        古くから港町として栄え、多くの人や文化が行き交ってきました。
+    </p>
+
+    <p>
+        江戸時代に町割りが整えられて以降、商業とおもてなしの中心として
+        発展してきたのが古町です。
+        現在も花街文化や老舗料亭、歴史的な街並みが残されています。
+    </p>
+
+    <h3>古町エリアの特徴</h3>
+    <ul>
+        <li>港町として発展してきた歴史</li>
+        <li>花街・料亭文化が残る情緒ある街並み</li>
+        <li>雪の日でも歩きやすいアーケード商店街</li>
+        <li>徒歩で巡れる観光・文化スポット</li>
+    </ul>
+
+    <p style="font-size:0.9em; color:#555;">
+    </p>
+
+<!--ガイド　写真-->
+    <div class="photo-row">
+        <img src="img/hurumati1.png">
+        <img src="img/hurumati2.jpeg">
+        <img src="img/hurumati3.jpeg">
+    </div>
+
+
+<p style="margin-top:15px; font-size:0.95em;">
+    古町エリアについて詳しく知りたい方は、
+    <a href="https://machiminato.jp/machiguide/"
+       target="_blank"
+       rel="noopener noreferrer"
+       style="color:green; font-weight:bold;">
+        新潟・古町まちガイド（公式サイト）
+    </a>
+    をご覧ください。
+</p>
+
+</section>
+<footer>
+    <p>古町駅プロジェクト</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
